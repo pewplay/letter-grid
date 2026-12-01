@@ -1,0 +1,64 @@
+{
+  "$schema": "https://raw.githubusercontent.com/pewplay/pewplay/main/schema/game.schema.json",
+  "title": "Letter Grid",
+  "description": "Shake a tray of letter dice and drag across neighbouring letters to find as many words as you can in three minutes. Free in your browser.",
+  "about": "Letter Grid is a fast word hunt played with real-looking letter dice settled into a plastic tray. Shake the tray and a fresh grid appears. Then drag your finger from letter to letter, up, down, sideways or diagonally, to spell words of three letters or more. Each die can only be used once in the same word.\n\nWords are checked against a dictionary of more than eighty thousand English words, including plurals and verb forms. Short words score a point, while five, six and seven letter words are worth much more, and anything of eight letters or longer earns eleven points.\n\nChoose the classic four by four grid or a bigger five by five grid with room for longer words, and play for two minutes, three minutes or without a clock. When time runs out you see how much of the grid you found, and the longest words you missed.",
+  "howToPlay": "Drag across adjacent letters, including diagonals, to spell a word, then lift your finger to submit it. Words need at least three letters and each die can be used once per word. Find as many words as you can before time runs out.",
+  "controls": [
+    {
+      "input": "Drag across letters",
+      "action": "Spell a word"
+    },
+    {
+      "input": "Lift finger",
+      "action": "Submit the word"
+    },
+    {
+      "input": "Type letters + Enter",
+      "action": "Find and submit with the keyboard"
+    },
+    {
+      "input": "Esc / P",
+      "action": "Pause"
+    }
+  ],
+  "tips": [
+    "Look for common endings like -ING, -ED and -ER around the grid.",
+    "Once you find a word, try its plural or other forms.",
+    "Qu counts as two letters on a single die.",
+    "Long words are worth far more than many short ones."
+  ],
+  "faq": [
+    {
+      "question": "Is Letter Grid free to play?",
+      "answer": "Yes. Letter Grid is free and runs in your browser, with no download or account."
+    },
+    {
+      "question": "Can I go back over a letter?",
+      "answer": "No. Each die can be used only once in the same word, but you can drag back to the previous letter to undo it."
+    },
+    {
+      "question": "How are points scored?",
+      "answer": "Three and four letter words score 1, five letters 2, six letters 3, seven letters 5 and eight or more letters 11 points."
+    }
+  ],
+  "category": "Word",
+  "tags": [
+    "word",
+    "letters",
+    "dice",
+    "vocabulary",
+    "puzzle"
+  ],
+  "author": "PewPlay",
+  "playMode": "SinglePlayer",
+  "orientation": "any",
+  "cover": "cover.jpg",
+  "screenshots": [
+    "screenshots/1.jpg",
+    "screenshots/2.jpg",
+    "screenshots/3.jpg"
+  ],
+  "added": "2026-12-01",
+  "draft": false
+}
