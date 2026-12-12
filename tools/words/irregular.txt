@@ -1,0 +1,345 @@
+# Irregular words, written by hand for PewPlay.
+# Each "I:" line lists a base word followed by ALL its forms; no rule is applied to it.
+# Lines starting with # are comments.
+
+# ── irregular verbs ──
+I: arise arises arose arisen arising
+I: awake awakes awoke awoken awaking
+I: be is am are was were been being
+I: bear bears bore borne born bearing
+I: beat beats beaten beating
+I: become becomes became becoming
+I: begin begins began begun beginning
+I: bend bends bent bending
+I: bet bets betting
+I: bid bids bidding
+I: bind binds bound binding
+I: bite bites bit bitten biting
+I: bleed bleeds bled bleeding
+I: blow blows blew blown blowing
+I: break breaks broke broken breaking
+I: breed breeds bred breeding
+I: bring brings brought bringing
+I: broadcast broadcasts broadcasting
+I: build builds built building buildings
+I: burn burns burned burnt burning
+I: burst bursts bursting
+I: buy buys bought buying
+I: cast casts casting
+I: catch catches caught catching
+I: choose chooses chose chosen choosing
+I: cling clings clung clinging
+I: come comes came coming
+I: cost costs costing
+I: creep creeps crept creeping
+I: cut cuts cutting
+I: deal deals dealt dealing
+I: dig digs dug digging
+I: dive dives dived dove diving
+I: do does did done doing
+I: draw draws drew drawn drawing drawings
+I: dream dreams dreamed dreamt dreaming
+I: drink drinks drank drunk drinking
+I: drive drives drove driven driving
+I: dwell dwells dwelt dwelled dwelling
+I: eat eats ate eaten eating
+I: fall falls fell fallen falling
+I: feed feeds fed feeding
+I: feel feels felt feeling feelings
+I: fight fights fought fighting
+I: find finds found finding
+I: flee flees fled fleeing
+I: fling flings flung flinging
+I: fly flies flew flown flying
+I: forbid forbids forbade forbidden forbidding
+I: forecast forecasts forecasting
+I: foresee foresees foresaw foreseen foreseeing
+I: forget forgets forgot forgotten forgetting
+I: forgive forgives forgave forgiven forgiving
+I: freeze freezes froze frozen freezing
+I: get gets got gotten getting
+I: give gives gave given giving
+I: go goes went gone going
+I: grind grinds ground grinding
+I: grow grows grew grown growing
+I: hang hangs hung hanged hanging
+I: have has had having
+I: hear hears heard hearing
+I: hide hides hid hidden hiding
+I: hit hits hitting
+I: hold holds held holding
+I: hurt hurts hurting
+I: input inputs inputting
+I: keep keeps kept keeping
+I: kneel kneels knelt kneeled kneeling
+I: knit knits knitted knitting
+I: know knows knew known knowing
+I: lay lays laid laying
+I: lead leads led leading
+I: lean leans leaned leant leaning leaner leanest
+I: leap leaps leaped leapt leaping
+I: learn learns learned learnt learning
+I: leave leaves left leaving
+I: lend lends lent lending
+I: let lets letting
+I: lie lies lay lain lying lied
+I: light lights lit lighted lighting lighter lightest lightly
+I: lose loses lost losing
+I: make makes made making
+I: mean means meant meaning meanings meaner meanest
+I: meet meets met meeting meetings
+I: mislay mislays mislaid mislaying
+I: mislead misleads misled misleading
+I: misread misreads misreading
+I: misspell misspells misspelled misspelt misspelling
+I: mistake mistakes mistook mistaken mistaking
+I: misunderstand misunderstands misunderstood misunderstanding
+I: mow mows mowed mown mowing
+I: offset offsets offsetting
+I: outdo outdoes outdid outdone outdoing
+I: outgrow outgrows outgrew outgrown outgrowing
+I: outrun outruns outran outrunning
+I: outshine outshines outshone outshining
+I: overcome overcomes overcame overcoming
+I: overdo overdoes overdid overdone overdoing
+I: overhear overhears overheard overhearing
+I: override overrides overrode overridden overriding
+I: overrun overruns overran overrunning
+I: oversee oversees oversaw overseen overseeing
+I: oversleep oversleeps overslept oversleeping
+I: overtake overtakes overtook overtaken overtaking
+I: overthrow overthrows overthrew overthrown overthrowing
+I: pay pays paid paying
+I: prove proves proved proven proving
+I: put puts putting
+I: quit quits quitting
+I: read reads reading readings
+I: rebuild rebuilds rebuilt rebuilding
+I: redo redoes redid redone redoing
+I: remake remakes remade remaking
+I: repay repays repaid repaying
+I: rerun reruns reran rerunning
+I: resell resells resold reselling
+I: retell retells retold retelling
+I: rewind rewinds rewound rewinding
+I: rewrite rewrites rewrote rewritten rewriting
+I: rid rids ridding
+I: ride rides rode ridden riding
+I: ring rings rang rung ringing ringed
+I: rise rises rose risen rising
+I: run runs ran running
+I: saw saws sawed sawn sawing
+I: say says said saying sayings
+I: see sees saw seen seeing
+I: seek seeks sought seeking
+I: sell sells sold selling
+I: send sends sent sending
+I: set sets setting settings
+I: sew sews sewed sewn sewing
+I: shake shakes shook shaken shaking
+I: shear shears sheared shorn shearing
+I: shed sheds shedding
+I: shine shines shone shined shining
+I: shoot shoots shot shooting
+I: show shows showed shown showing
+I: shrink shrinks shrank shrunk shrinking
+I: shut shuts shutting
+I: sing sings sang sung singing
+I: sink sinks sank sunk sinking
+I: sit sits sat sitting
+I: sleep sleeps slept sleeping
+I: slide slides slid sliding
+I: sling slings slung slinging
+I: slit slits slitting
+I: smell smells smelled smelt smelling
+I: sow sows sowed sown sowing
+I: speak speaks spoke spoken speaking
+I: speed speeds sped speeded speeding
+I: spell spells spelled spelt spelling
+I: spend spends spent spending
+I: spill spills spilled spilt spilling
+I: spin spins spun spinning
+I: spit spits spat spitting
+I: split splits splitting
+I: spoil spoils spoiled spoilt spoiling
+I: spread spreads spreading
+I: spring springs sprang sprung springing
+I: stand stands stood standing
+I: steal steals stole stolen stealing
+I: stick sticks stuck sticking
+I: sting stings stung stinging
+I: stink stinks stank stunk stinking
+I: stride strides strode striding
+I: strike strikes struck striking
+I: string strings strung stringing
+I: strive strives strove striven strived striving
+I: swear swears swore sworn swearing
+I: sweep sweeps swept sweeping
+I: swell swells swelled swollen swelling
+I: swim swims swam swum swimming
+I: swing swings swung swinging
+I: take takes took taken taking
+I: teach teaches taught teaching
+I: tear tears tore torn tearing
+I: tell tells told telling
+I: think thinks thought thinking
+I: throw throws threw thrown throwing
+I: thrust thrusts thrusting
+I: tread treads trod trodden treading
+I: undergo undergoes underwent undergone undergoing
+I: understand understands understood understanding
+I: undertake undertakes undertook undertaken undertaking
+I: undo undoes undid undone undoing
+I: uphold upholds upheld upholding
+I: upset upsets upsetting
+I: wake wakes woke woken waking
+I: wear wears wore worn wearing
+I: weave weaves wove woven weaving
+I: weep weeps wept weeping
+I: wet wets wetted wetting wetter wettest
+I: win wins won winning
+I: wind winds wound winding
+I: withdraw withdraws withdrew withdrawn withdrawing
+I: withhold withholds withheld withholding
+I: withstand withstands withstood withstanding
+I: wring wrings wrung wringing
+I: write writes wrote written writing
+I: panic panics panicked panicking
+I: picnic picnics picnicked picnicking
+I: mimic mimics mimicked mimicking
+I: traffic
+I: frolic frolics frolicked frolicking
+
+# ── irregular nouns ──
+I: man men
+I: woman women
+I: child children
+I: foot feet
+I: tooth teeth
+I: goose geese
+I: mouse mice
+I: ox oxen
+I: person people persons
+I: die dice dies died dying
+I: knife knives
+I: wife wives
+I: life lives
+I: leaf leaves
+I: loaf loaves
+I: thief thieves
+I: half halves
+I: calf calves
+I: shelf shelves
+I: wolf wolves
+I: elf elves
+I: self selves
+I: scarf scarves scarfs
+I: hoof hooves hoofs
+I: wharf wharves wharfs
+I: dwarf dwarfs dwarves
+I: potato potatoes
+I: tomato tomatoes
+I: hero heroes
+I: echo echoes echoed echoing
+I: veto vetoes vetoed vetoing
+I: torpedo torpedoes torpedoed torpedoing
+I: volcano volcanoes volcanos
+I: mosquito mosquitoes mosquitos
+I: domino dominoes
+I: buffalo buffaloes buffalos
+I: tornado tornadoes tornados
+I: cargo cargoes cargos
+I: crisis crises
+I: thesis theses
+I: basis bases
+I: oasis oases
+I: axis axes
+I: analysis analyses
+I: diagnosis diagnoses
+I: cactus cacti cactuses
+I: fungus fungi
+I: nucleus nuclei
+I: radius radii
+I: stimulus stimuli
+I: index indexes indices indexed indexing
+I: appendix appendixes appendices
+I: criterion criteria
+I: phenomenon phenomena
+I: bacterium bacteria
+I: medium media mediums
+I: curriculum curricula curriculums
+I: datum data
+I: larva larvae
+I: antenna antennas antennae
+I: formula formulas formulae
+I: stomach stomachs
+I: monarch monarchs
+I: epoch epochs
+I: matriarch matriarchs
+I: patriarch patriarchs
+I: quiz quizzes quizzed quizzing
+I: chief chiefs
+I: fireman firemen
+I: postman postmen
+I: policeman policemen
+I: fisherman fishermen
+I: snowman snowmen
+I: gentleman gentlemen
+I: chairman chairmen
+I: craftsman craftsmen
+I: sportsman sportsmen
+I: salesman salesmen
+I: spokesman spokesmen
+I: businessman businessmen
+I: businesswoman businesswomen
+I: milkman milkmen
+I: watchman watchmen
+I: workman workmen
+I: doorman doormen
+I: caveman cavemen
+I: horseman horsemen
+I: seaman seamen
+I: madman madmen
+I: human humans
+I: grandchild grandchildren
+I: stepchild stepchildren
+I: penny pennies pence
+I: brother brothers brethren
+I: louse lice
+I: passerby passersby
+
+# ── irregular adjectives ──
+I: good better best
+I: bad worse worst
+I: far farther further farthest furthest
+I: little littler littlest
+I: many more most
+I: much
+I: shy shyer shyest shyly
+I: sly slyer slyest slyly
+I: dry drier driest dryer dryly dried dries drying
+I: true truer truest truly
+I: due duly dues
+I: whole wholly wholes
+I: public publicly
+I: ill ills
+
+# ── adverbs and other words with unusual forms ──
+I: well wells welled welling
+I: fast faster fastest fasts fasted fasting
+I: hard harder hardest
+I: late later latest lately
+I: early earlier earliest
+I: often oftener
+I: babysit babysits babysat babysitting babysitter babysitters
+I: bookshelf bookshelves
+I: housewife housewives
+I: program programs programmed programming programmer programmers
+I: worship worships worshiped worshipped worshiping worshipping
+I: reset resets resetting
+I: superhero superheroes
+I: hypothesis hypotheses
+I: outfit outfits outfitted outfitting
+I: foreman foremen
+I: freshman freshmen
+I: emphasis emphases

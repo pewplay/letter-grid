@@ -1,0 +1,32 @@
+# Words T–Z, written by hand for PewPlay.
+
+N: table tablet tablespoon tack tactic tadpole tag tail tailor tale talent talk tangerine tank tap tape target task taste tax taxi tea teacher teacup team teammate teapot tear teaspoon technique teen teenager telephone telescope television temper temperature temple tenant tendency tent term terminal terrace territory test text texture theater theatre theme theory thermometer thing thinker thirst thorn thread threat throat throne thumb thunder ticket tide tie tiger tile timber time timer tin tip tissue title toad toast toaster toe toddler toilet token tomb ton tone tongue tool toolbox tooth toothbrush top topic torch total touch tour tourist tournament towel tower town toy trace track tractor trade tradition traffic trail trailer train trainer trait tram transport trap trash tray treasure treat treaty tree trend trial triangle tribe trick trip trophy trouble truck trumpet trunk trust truth tub tube tuck tug tulip tumble tune tunnel turkey turn turtle tutor twig twin twist type typo
+N: umbrella uncle undergraduate uniform union unit universe university update upgrade usage user utensil
+N: vacation vacuum valley value van vase vault vegetable vehicle veil vein vendor venture venue verb verse version vessel vest vet veteran victim victory video view viewer village villager vine vinegar violin visit visitor vitamin voice volume volunteer vote voter vowel voyage vulture
+N: wage wagon waist wait waiter waitress walk wall wallet walnut walrus wand war wardrobe warehouse warning warrior wash washer wasp waste watch water waterfall wave way weakness weapon weather web website wedding weed week weekend weight welcome well west whale wheat wheel whip whisker whisper whistle wig wild willow win window wing winner winter wire wish witch witness wizard wonder wood woodpecker word work worker workshop world worm worry wound wreck wreath wrench wrist writer
+N: yacht yard yarn yawn year yell yolk youngster youth
+N: zebra zero zip zipper zone zoo
+V: tackle tag+ talk tame tangle tap+ tape taste tax tease telephone tempt tend terrify test thank thaw thrill thrive throb+ thud+ tick tickle tidy tilt time tip+ tire toast toddle tolerate topple toss total touch tour tow trace track trade trail train transfer+ transform translate transmit+ transport trap+ travel tremble trick trickle trim+ trip+ triumph trot+ trouble trudge trust try tuck tug+ tumble tune turn tutor twinkle twirl twist twitch type
+V: underline unfold unite unlock unpack unravel untie unwrap+ update upgrade urge use utter
+V: vacuum value vanish vary venture verify view visit voice volunteer vote
+V: wade wag+ wail wait waive walk wander want warm warn wash waste watch water wave weaken wed+ weigh welcome whack wheeze whip+ whirl whisk whisper whistle widen wiggle wink wipe wish wobble wonder work worry wound wrap+ wreck wrestle wriggle wrinkle
+V: yank yawn yell yelp yield
+V: zap+ zigzag+ zip+ zoom
+NV: tackle tag tail talk tap tape taste tax test thrill tick tie time tip toast total touch tour toy trace track trade trail train transport trap travel treat trick trip trouble trust tug tumble tune turn twist type
+NV: update upgrade use
+NV: vacuum value venture view visit voice volunteer vote
+NV: wait walk wash waste watch water wave welcome whip whisper whistle wish wonder work worry wound wrap wreck
+NV: yawn yell zip zoom
+A: tall tame tan tasty tender~ tense~ terrible terrific thankful~ thick~ thin thirsty thorough~ thoughtful~ tidy tight~ timid tiny tired top total~ tough tragic tremendous~ tricky tropical true typical~
+A: ugly ultimate~ unable unaware uncertain uncomfortable unfair~ unfortunate~ unhappy unique~ united universal unknown unlikely unlucky unpleasant unusual~ upper upright upset urban urgent~ useful~ useless usual~
+A: vague~ vain valid valuable various~ vast~ verbal vertical~ violent~ virtual~ visible visual~ vital vivid~ vocal
+A: warm~ wary weak~ wealthy weary weekly weird~ welcome western wet whole wicked wide~ wild~ willing~ windy wise~ witty wobbly wonderful~ wooden woolly worried worthy wrong~
+A: yellow young yummy zany
+AC: tall tame tan tasty tender tense thick thin thirsty tidy tight tiny tough tricky ugly unhappy vague warm wary weak wealthy weary weird wide wild windy wise witty wobbly worthy yellow young yummy zany
+O: than thank thanks that the their theirs them themselves then there thereby therefore these they thick this thorough those though thousand three thrice through throughout thus till to today together tomorrow tonight too toward towards tremendously twelve twenty twice two
+O: unless unlike until up upon upstairs upward upwards us
+O: very via
+O: was we weekday were what whatever when whenever where whereas wherever whether which while whilst who whoever whom whose why with within without wow
+O: yeah yes yesterday yet you your yours yourself yourselves
+O: zeal
+O: tennis thunder timber transport trash tuition unity vanilla violence warmth wealth weather wildlife wisdom wool youth zinc

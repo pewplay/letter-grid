@@ -1,0 +1,18 @@
+# Words L–M, written by hand for PewPlay.
+
+N: label lace lad ladder lady ladybug lagoon lake lamb lamp land landing landlord landmark landscape lane language lantern lap laptop lark laser lash latch laugh launch laundry law lawn lawyer layer leader leaflet league leak learner lease leather lecture ledge leg legend lemon lemonade length lens leopard lesson letter lettuce level lever liar library licence license lid lift limb limit line linen liner link lion lip liquid list listener liter litter lizard llama load lobby lobster local location lock locker locomotive lodge loft log logo loop lord lorry loser loss lot lotion lottery lounge lover lump lunch lung lyric
+N: machine magazine magician magnet maid mail mailbox major majority maker mammal manager mane mango manner mansion mantle manual map maple marathon marble march mare margin mark marker market marsh mask mass mast master mat match mate material matter mattress mayor maze meadow meal measure meat mechanic medal meeting melody melon member memo memory menu merchant mermaid mess message metal meteor meter method microphone microscope microwave midnight mile milestone mill minute mind mine miner mineral minister minority mint miracle mirror miss mission mist mistake mitten mix mixture moan mobile mode model modem moment monitor monk monkey monster month monument mood moon mop moral morning mosque moss motel moth mother motion motor motorcycle motto mound mount mountain mourner mouth move movement movie muffin mug mule mummy muscle museum mushroom musician mustache mystery myth
+V: label lack land last latch laugh launch lead lean leap learn lease lecture lend level lick lift light like limit limp line linger link list listen litter live load loan locate lock lodge log+ long look loop loosen lose love lower lunge lure lurk
+V: magnify mail maintain make manage manufacture map+ march mark marry marvel mash mask master match matter mature measure meddle melt memorize mend mention merge mess migrate milk mimic mind mingle minimize mirror misbehave miss mix moan mock modify moisten monitor mop+ motivate mount mourn move mow mug+ multiply mumble munch murmur mutter
+NV: label lack land lap+ launch laugh lead leak lease lecture level license lift limit line link list litter load loan lock lodge log loop love lunch lure
+NV: mail map march mark mask master match matter measure mention mess milk mind mirror miss mix moan model monitor mop mount move mug murmur
+A: large~ last~ late lavish lazy lean legal~ legendary level light~ likely limp linear liquid literal~ little live lively local~ lofty logical~ lonely long loose~ loud~ lovely loving lowly loyal~ lucky lumpy lush
+A: mad~ magic magical~ magnetic main~ major male mean mechanical medical~ medium mellow merry~ messy metal mighty mild~ military mini minor minute miserable misty mixed mobile moderate~ modern modest~ moist moldy monthly moral~ mortal muddy murky musical mute mutual~ mysterious~
+AC: large late lazy lean light likely little lively lofty lonely long loose loud lovely lowly lucky lumpy lush
+AC: mad mean mellow merry messy mighty mild misty moist moldy muddy murky
+O: lately lazily least less lest lightly likewise loudly lovingly
+O: madam maybe me meanwhile merely midday mine minus moreover mostly much my myself
+O: lightning luggage machinery mail magic math mathematics meat medicine milk money mud music
+
+O: lava moose
+V: mine
