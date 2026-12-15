@@ -1,0 +1,33 @@
+# Words H–K, written by hand for PewPlay.
+
+N: habit habitat hack hail haircut hairdresser hall hallway halt ham hamburger hammer hammock hamster hand handbag handful handle handshake handwriting hanger harbor hardship harm harness harp harvest hat hatch hawk hazard haze head headache headline headphone heap heart heat heater heaven hedge hedgehog heel height heir helicopter helmet helper hen herb herd hermit hike hiker hill hint hip hippo historian hit hive hobby hole holiday hollow home homeland honey honor hood hook hoop hop hope horizon horn horror horse hose hospital host hostage hotel hound hour house household housewife hug hum human humor hump hunch hunt hunter hurdle hurricane hurry hut hydrant hymn
+N: ice iceberg icicle icon idea ideal identity idiom idol igloo illness illusion illustration image imagination impact import impression improvement inch incident income increase index industry infant infection influence ingredient inhabitant initial injection injury ink inn insect insert inside insight inspector inspiration instance instant instinct institute instruction instrument insult intention interest interior internet interval interview introduction invention inventor investigation investment invitation iron island issue item itinerary ivy
+N: jacket jaguar jail jam jar jaw jeep jelly jellyfish jersey jet jewel job jockey jog joint joke journal journey joy judge jug juggler juice jump jumper jungle junior jury
+N: kangaroo keeper kennel kettle key keyboard kick kid kidney kilogram kilometer kind king kingdom kiss kit kitchen kite kitten kiwi knee knight knob knock knot koala
+V: hack hail halt hammer hand handle harm harvest hasten hatch haul haunt head heal heap heat heave help herd hesitate hike hint hire hiss hoist hollow honk honor hook hoot hop+ hope hover howl hug+ hum+ hunt hurl hurry hush hustle
+V: identify ignore illuminate illustrate imagine imitate immerse impact implement imply import impose impress imprison improve include increase indicate infect influence inform inhale inject injure inquire insert insist inspect inspire install instruct insult insure intend interact interfere interpret interrupt interview introduce invade invent invest investigate invite involve iron irritate isolate issue itch
+V: jab+ jam+ jingle jog+ join joke jolt judge juggle jump justify
+V: kick kid+ kindle kiss knead knock knot+
+NV: hack hail halt hammer hand handle harm harvest hatch haul head heap heat help herd hike hint hire hiss honor hook hoot hop hope hose host hover howl hug hum hunt hurry hush
+NV: ice impact import increase influence insert insult interest interview iron issue itch
+NV: jam jog joke judge jump
+NV: kick kiss knock knot
+A: hairy handsome~ handy happy harmful harmless~ harsh~ hasty healthy heavy helpful~ helpless~ heroic hidden high hilly hollow holy homemade honest~ hopeful~ hopeless~ horrible horrid hot huge~ humble humid hungry hurt
+A: icy ideal~ identical~ idle ill illegal~ imaginary immediate~ immense~ impatient~ important~ impossible incredible independent~ indoor infinite~ informal~ initial~ innocent~ inner instant~ intense~ intelligent~ interested interesting internal~ invisible itchy
+A: jealous~ jolly joyful~ juicy jumpy junior just~
+A: keen~ kind~ kindly knowing
+AC: hairy handy happy harsh hasty healthy heavy high hilly hot humble hungry
+AC: icy idle itchy
+AC: jolly juicy jumpy
+AC: keen kind
+O: halfway handball happily hastily heavily hello hence here hereby hers herself hey hi him himself his honestly hooray how however huge hundred hurrah
+O: indeed indoors inside instead into its itself
+O: jazz jeans justice
+O: knowledge
+O: happiness health heritage homework honesty hospitality housework humanity humidity hydrogen hygiene
+O: ignorance independence inflation information innocence insurance intelligence
+
+O: hockey hay headquarters hunger
+V: inherit
+N: history
+A: historic

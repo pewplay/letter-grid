@@ -1,0 +1,17 @@
+# Words N–O, written by hand for PewPlay.
+
+N: nail name nap napkin narrator nation native navy neck necklace need needle neighbor neighbour neighborhood nephew nerve nest net network newcomer newspaper nickname niece night nightmare nod node noise nomad nominee noodle noon norm north nose note notebook notice notion noun novel novelist nugget number nun nurse nursery nut
+N: oak oar oath object objective obstacle occasion occupation ocean octopus odor offer office officer official oil ointment omelet onion opening opera operation operator opinion opponent opportunity option orange orbit orchard orchestra order organ organization organizer origin ornament orphan ostrich otter ounce outcome outfit outing outlet outline outlook output oval oven overview owl owner ox oyster
+V: nag+ nail name nap+ narrate navigate near need neglect negotiate nest nibble nod+ nominate note notice notify nudge number nurse nurture
+V: obey object oblige observe obtain occupy occur+ offend offer omit+ open operate oppose opt order organize originate outline overflow overlap+ overlook owe own
+NV: nail name nap need nest net+ nod note notice number nurse
+NV: object offer oil order outline
+A: naive narrow~ nasty national~ native natural~ naughty near~ neat~ necessary needy negative~ nervous~ neutral new~ nice~ nifty nimble noble noisy normal~ northern nosy notable numerous
+A: obedient obvious~ occasional~ odd~ offensive official~ old only open~ opposite optional oral orange orderly ordinary organic original~ other outdoor outer outgoing outrageous outside outstanding oval overall overdue overnight overseas own
+AC: narrow nasty naughty near neat needy new nice nifty nimble noble noisy nosy
+AC: odd old
+O: namely nearby nearly necessarily neither never nevertheless newly next nicely nine nineteen ninety no nobody nonetheless none noon nor normally not nothing now nowadays nowhere
+O: oasis occasionally of off offline often oh okay on once one oneself online onto or otherwise ought our ours ourselves out outdoors outward over overhead overseas own
+O: nature news nitrogen nonsense nutrition obedience oxygen
+
+O: offspring
