@@ -80,3 +80,4 @@ html, body {
 @media (max-width: 360px) {
   .pp-mode .pp-btn { padding-left: 8px; padding-right: 8px; white-space: nowrap; }
 }
+.pp-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
