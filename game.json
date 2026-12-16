@@ -1,9 +1,9 @@
 {
   "$schema": "https://raw.githubusercontent.com/pewplay/pewplay/main/schema/game.schema.json",
   "title": "Letter Grid",
-  "description": "Drag across neighbouring letter dice to spell words before time runs out. Play solo, against the computer, with a friend or online.",
-  "about": "Letter Grid is a fast word hunt on a tray of letter dice. A fresh grid appears every game: drag your finger from letter to letter, up, down, sideways or diagonally, to spell words of three letters or more. Each die can only be used once in the same word, and longer words are worth far more than short ones.\n\nPlay solo on the classic four by four grid or a bigger five by five grid with room for long words, for two minutes, three minutes or with no clock at all. When the game ends you see how much of the grid you found and the longest words you missed. Words are checked against a list of more than twenty thousand English words, plurals and verb forms included.\n\nOr make it a duel on the same grid: race the computer at three levels, take turns with a friend on one device, or play online with a code or a quick match. Every word scores for whoever found it, but words found by both players are crossed out, so the best words are the ones your rival misses.",
-  "howToPlay": "Drag across neighbouring letters, diagonals included, then lift your finger to submit the word. You can also tap the letters one by one and tap the last one again, or type the word and press Enter. Words need at least three letters and each die can be used once per word. In a duel, words found by both players score nothing.",
+  "description": "Drag across neighbouring letter tiles on a wooden tray to spell words before time runs out. Play solo, against the computer, with a friend or online.",
+  "about": "Letter Grid is a fast word hunt on a wooden tray of cream letter tiles. A fresh grid appears every game: drag your finger from letter to letter, up, down, sideways or diagonally, to spell words of three letters or more. Each die can only be used once in the same word, and longer words are worth far more than short ones.\n\nPlay solo on the classic four by four grid or a bigger five by five grid with room for long words, for two minutes, three minutes or with no clock at all. When the game ends you see how much of the grid you found and the longest words you missed. Words are checked against a list of more than twenty thousand English words, plurals and verb forms included.\n\nOr make it a duel on the same grid: race the computer at three levels, take turns with a friend on one device, or play online with a code or a quick match. Every word scores for whoever found it, but words found by both players are crossed out, so the best words are the ones your rival misses.\n\nThe score sits big at the top centre with the clock, the mode at the top left, and your found words collect in a panel beside the tray. Online, a small ping readout sits at the bottom left. The red button at the top right switches fullscreen on and off from inside the game, in the menu too, so you can always get back out.",
+  "howToPlay": "Drag across neighbouring letters, diagonals included, then lift your finger to submit the word. You can also tap the letters one by one and tap the last one again, or type the word and press Enter. Words need at least three letters and each die can be used once per word. In a duel, words found by both players score nothing. The score and clock sit big at the top centre; the red button top-right toggles fullscreen.",
   "controls": [
     {
       "input": "Drag across letters",
@@ -22,8 +22,12 @@
       "action": "Remove the last letter"
     },
     {
+      "input": "Red button, top right",
+      "action": "Fullscreen on/off, also from the menu"
+    },
+    {
       "input": "Esc",
-      "action": "Clear the word, or pause"
+      "action": "Clear the word, or pause (in fullscreen, Esc leaves fullscreen)"
     }
   ],
   "tips": [
@@ -31,7 +35,9 @@
     "Once you find a word, try its plural or other forms.",
     "Qu counts as two letters on a single die.",
     "Long words are worth far more than many short ones: five letters score 2, six score 3, seven score 5 and eight or more score 11.",
-    "In a duel, hunt for the less obvious words: the ones you both find are crossed out."
+    "In a duel, hunt for the less obvious words: the ones you both find are crossed out.",
+    "Online, the small ping at the bottom left shows how fast your connection is.",
+    "On a phone, tap the red button top right for fullscreen; tap it again to come back out."
   ],
   "faq": [
     {
@@ -44,11 +50,15 @@
     },
     {
       "question": "Can I play online against a friend?",
-      "answer": "Yes. Choose Online, create a game and share the code, join a friend with their code, or pick a quick match. You both get the same grid at the same time and the most points after two minutes wins."
+      "answer": "Yes. Choose Online, create a game and share the code, join a friend with their code, or pick a quick match. You both get the same grid at the same time and the most points after two minutes wins. A small ping readout at the bottom left shows your connection speed."
     },
     {
       "question": "Can two people play on the same device?",
       "answer": "Yes. In 2 players, Player 1 plays the grid for two minutes, then a Pass to Player 2 screen hides it until Player 2 taps I'm ready and plays the same grid. Words you both found score nothing."
+    },
+    {
+      "question": "How do I use fullscreen?",
+      "answer": "Tap the red button at the top right: it works in the menu and during the game, and tapping it again (or pressing Esc) leaves fullscreen. On iPhone, where Safari does not offer element fullscreen, the button is hidden."
     }
   ],
   "category": "Word",
@@ -62,11 +72,11 @@
   "author": "PewPlay",
   "playMode": "Both",
   "orientation": "any",
-  "cover": "cover.jpg",
+  "cover": "cover.png",
   "screenshots": [
-    "screenshots/1.jpg",
-    "screenshots/2.jpg",
-    "screenshots/3.jpg"
+    "screenshots/1.png",
+    "screenshots/2.png",
+    "screenshots/3.png"
   ],
   "added": "2026-12-01",
   "draft": false,
