@@ -175,6 +175,13 @@
       count: duel ? 3 : 0, countShown: 4, cpu: null,
     };
     if (mode === 'cpu') setupCpu();
+    const sr = document.getElementById('sr');
+    if (sr) {
+      const rows = [];
+      for (let r = 0; r < n; r++) rows.push(G.grid.slice(r * n, r * n + n)
+        .map(c => c === 'qu' ? 'Qu' : c.toUpperCase()).join(' '));
+      sr.textContent = 'Grid ' + n + ' by ' + n + ': ' + rows.join(', ') + '. Type a word or drag across neighbouring letters.';
+    }
   }
   const me = () => G.players[G.turn];
   const word = () => G.path.map(i => G.grid[i]).join('');
@@ -355,7 +362,13 @@
     net.timer = setInterval(() => { if (net) sendMine(); }, 2000);
     hideOverlay();
     if (net.host) hostNewRound();
-    else { state = 'waiting'; showActions('Online match', 'Letter Grid', 'Getting the grid ready…', 'Leave match', () => { leaveOnline(); openMenu(); }, null, null); }
+    else {
+      state = 'waiting'; showActions('Online match', 'Letter Grid', 'Getting the grid ready…', 'Leave match', () => { leaveOnline(); openMenu(); }, null, null);
+      // The host may have already written the round state before this
+      // listener attached: replay the room's current state, or the guest
+      // waits for a grid that already arrived.
+      if (r.state) onState(r.state);
+    }
   }
   function hostNewRound() {
     const round = (net.round || 0) + 1, seed = newSeed();
