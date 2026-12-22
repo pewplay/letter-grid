@@ -1,9 +1,10 @@
 {
   "$schema": "https://raw.githubusercontent.com/pewplay/pewplay/main/schema/game.schema.json",
   "title": "Letter Grid",
-  "description": "Drag across neighbouring letter tiles on a wooden tray to spell words before time runs out. Play solo, against the computer, with a friend or online.",
-  "about": "Letter Grid is a fast word hunt on a wooden tray of cream letter tiles. A fresh grid appears every game: drag your finger from letter to letter, up, down, sideways or diagonally, to spell words of three letters or more. Each die can only be used once in the same word, and longer words are worth far more than short ones.\n\nPlay solo on the classic four by four grid or a bigger five by five grid with room for long words, for two minutes, three minutes or with no clock at all. When the game ends you see how much of the grid you found and the longest words you missed. Words are checked against a list of more than twenty thousand English words, plurals and verb forms included.\n\nOr make it a duel on the same grid: race the computer at three levels, take turns with a friend on one device, or play online with a code or a quick match. Every word scores for whoever found it, but words found by both players are crossed out, so the best words are the ones your rival misses.\n\nThe score sits big at the top centre with the clock, the mode at the top left, and your found words collect in a panel beside the tray. Online, a small ping readout sits at the bottom left. The red button at the top right switches fullscreen on and off from inside the game, in the menu too, so you can always get back out.",
-  "howToPlay": "Drag across neighbouring letters, diagonals included, then lift your finger to submit the word. You can also tap the letters one by one and tap the last one again, or type the word and press Enter. Words need at least three letters and each die can be used once per word. In a duel, words found by both players score nothing. The score and clock sit big at the top centre; the red button top-right toggles fullscreen.",
+  "seoTitle": "Letter Grid: 2 Player Word Hunt Game Online",
+  "description": "Letter Grid is a free online word game: drag across letter tiles to spell words, solo or against the computer, a friend or a rival.",
+  "about": "Letter Grid is a fast word hunt on a wooden tray of cream letter tiles. A fresh grid appears every game: drag your finger from letter to letter, up, down, sideways or diagonally, to spell words of three letters or more. Each die can only be used once in the same word, and longer words are worth far more than short ones.\n\nPlay solo on the classic four by four grid or a bigger five by five grid with room for long words, for two minutes, three minutes or with no clock at all. When the game ends you see how much of the grid you found and the longest words you missed. Words are checked against a list of more than twenty thousand English words, plurals and verb forms included.\n\nOr make it a duel on the same grid: race the computer at three levels, take turns with a friend on one device, or play online with a code or a quick match. Every word scores for whoever found it, but words found by both players are crossed out, so the best words are the ones your rival misses.\n\nThe score sits big at the top centre with the clock, the mode at the top left, and your found words collect in a panel beside the tray.",
+  "howToPlay": "Letter Grid is a word hunt where you find as many words as possible in a tray of letters. Drag across neighbouring letters, including diagonals, and lift to submit. You can also tap letters and tap the last one again, or type a word and press Enter. Words need at least three letters, and each die can be used once per word.\n\nLonger words score more: three or four letters give 1 point, five give 2, six give 3, seven give 5, and eight or more give 11. Solo offers 4x4 or 5x5 grids with two minutes, three minutes or no clock. In a duel, words found by both players score nothing. Play the computer at three levels, take turns on one device, or play online with a code or quick match.",
   "controls": [
     {
       "input": "Drag across letters",
@@ -35,11 +36,17 @@
     "Once you find a word, try its plural or other forms.",
     "Qu counts as two letters on a single die.",
     "Long words are worth far more than many short ones: five letters score 2, six score 3, seven score 5 and eight or more score 11.",
-    "In a duel, hunt for the less obvious words: the ones you both find are crossed out.",
-    "Online, the small ping at the bottom left shows how fast your connection is.",
-    "On a phone, tap the red button top right for fullscreen; tap it again to come back out."
+    "In a duel, hunt for the less obvious words: the ones you both find are crossed out."
   ],
   "faq": [
+    {
+      "question": "How do you play Letter Grid?",
+      "answer": "Connect adjacent letters on the grid to spell words of three letters or more, without reusing a die in one word. Submit each word before time runs out, and prioritise long words for bigger scores."
+    },
+    {
+      "question": "Which words count in this word search game?",
+      "answer": "Words are checked against a list of more than twenty thousand English words, including plurals and verb forms. Each needs at least three letters and must follow neighbouring tiles."
+    },
     {
       "question": "Is Letter Grid free to play?",
       "answer": "Yes. Letter Grid is free and runs in your browser, with no download or account."
@@ -50,7 +57,7 @@
     },
     {
       "question": "Can I play online against a friend?",
-      "answer": "Yes. Choose Online, create a game and share the code, join a friend with their code, or pick a quick match. You both get the same grid at the same time and the most points after two minutes wins. A small ping readout at the bottom left shows your connection speed."
+      "answer": "Yes. Choose Online, create a game and share the code, join a friend with their code, or pick a quick match. You both get the same grid at the same time and the most points after two minutes wins."
     },
     {
       "question": "Can two people play on the same device?",
